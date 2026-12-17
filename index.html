@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<!--
+  ======================================================================
+  LANDING PAGE
+
+  Three sections, each a free-form "collage" you arrange yourself.
+
+  - TEXT lives in this file: just edit the words.
+  - POSITIONS live in assets/js/home-layout.js. Don't edit them by hand:
+    open this page with ?arrange on the end of the address
+    (e.g. index.html?arrange), drag things around, then press
+    "Copy layout" and paste it into home-layout.js. See README.md.
+  - GRAPHICS: every grey box names the file it's waiting for. Drop that
+    file into assets/graphics/home/ and it appears.
+
+  To add a new thing to a section, copy any <div class="item" ...> block,
+  give it a NEW data-id, and change its graphic name. It will appear in
+  the top-left of its section; drag it into place in arrange mode.
+  ======================================================================
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lizzie's Headspace</title>
+  <meta name="description" content="Lissel: industrial design student, research associate, and jack of all trades.">
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/entries.js" defer></script>
+  <script src="assets/js/site.js" defer></script>
+  <script src="assets/js/home-layout.js" defer></script>
+  <script src="assets/js/home.js" defer></script>
+</head>
+<body data-page="about" class="home">
+<main>
+
+  <!-- ===================== SECTION 1: intro ===================== -->
+  <section class="collage" data-section-id="intro" data-bg="assets/graphics/home/intro-bg" data-bg-fixed>
+
+    <div class="item" data-id="intro-art" data-fit="contain" data-exit="left">
+      <!-- Animated: frames intro-art-1, intro-art-2, intro-art-3 … flip at data-fps per second. -->
+      <div class="slot" data-graphic="assets/graphics/home/intro-art" data-frames="auto" data-fps="1" data-label="Intro artwork (animated)" data-size="1200 × 1200"></div>
+    </div>
+
+    <div class="item item--text" data-id="intro-note" data-exit="right">
+      <div class="slot item-bg" data-graphic="assets/graphics/home/intro-note" data-label="Note background" data-size="800 × 900"></div>
+      <div class="item-content">
+        <h1>Hi, I’m Lissel.</h1>
+        <p>If you’re here, I would assume that’s because you’re interested to get to know a little more about me (SCORE!), so here’s a quick rundown.</p>
+        <p class="item-foot">Scroll for more!</p>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- ===================== SECTION 2: featured work ===================== -->
+  <!-- Each bubble links to a page: change href="..." to point anywhere. -->
+  <section class="collage" data-section-id="work">
+
+    <a class="item item--text" data-id="bubble-1" href="posts/magazine-design.html">
+      <div class="slot item-bg" data-graphic="assets/graphics/home/bubble-1" data-label="Bubble" data-size="900 × 550"></div>
+      <div class="item-content">
+        <h2>Magazine design</h2>
+        <p>A whole module’s worth of Photoshop, Illustrator and InDesign — written as a comic, then printed and hand-bound at home.</p>
+      </div>
+    </a>
+
+    <div class="item" data-id="photo-1" data-fit="cover">
+      <div class="slot" data-graphic="assets/graphics/home/photo-1" data-label="Photo" data-size="800 × 400"></div>
+    </div>
+
+    <a class="item item--text" data-id="bubble-2" href="posts/charm-to-table.html">
+      <div class="slot item-bg" data-graphic="assets/graphics/home/bubble-2" data-label="Bubble" data-size="900 × 550"></div>
+      <div class="item-content">
+        <h2>Charm to Table</h2>
+        <p>A Singapore / multi-cultural inspired tableware brand, built from scratch.</p>
+      </div>
+    </a>
+
+    <div class="item" data-id="photo-2" data-fit="cover">
+      <div class="slot" data-graphic="assets/graphics/home/photo-2" data-label="Photo" data-size="500 × 600"></div>
+    </div>
+
+    <a class="item item--text" data-id="bubble-3" href="posts/luckyyou.html">
+      <div class="slot item-bg" data-graphic="assets/graphics/home/bubble-3" data-label="Bubble" data-size="900 × 550"></div>
+      <div class="item-content">
+        <h2>LUCKYYOU</h2>
+        <p>Stage visuals, a single cover that’s now on Spotify, and merch for a local band.</p>
+      </div>
+    </a>
+
+    <div class="item" data-id="photo-3" data-fit="cover">
+      <div class="slot" data-graphic="assets/graphics/home/photo-3" data-label="Photo" data-size="700 × 560"></div>
+    </div>
+
+    <a class="item item--text item--auto" data-id="see-all" href="projects.html">
+      <div class="item-content">
+        <p><strong>See all projects →</strong></p>
+      </div>
+    </a>
+
+  </section>
+
+  <!-- ===================== SECTION 3: about ===================== -->
+  <section class="collage" data-section-id="about">
+
+    <div class="item item--text item--auto" data-id="about-text">
+      <div class="slot item-bg" data-graphic="assets/graphics/home/about-note" data-label="About text backing" data-size="900 × 2100"></div>
+      <div class="item-content">
+        <h2>A bit about me</h2>
+        <p>As for schooling, this was my general path.</p>
+        <p><strong>2022 – 2023</strong><br>Raffles Institution (Physics, Chemistry, Economics, Mathematics and General Paper)</p>
+        <p><strong>2024 – present</strong><br>Bachelor of Industrial Design, NUS (currently on a Leave of Absence from school to pursue an internship)</p>
+        <p>People often ask what led to my pivot from being in Science my entire life to pursuing a Bachelor of Arts in university. I’ve always sought out new experiences and I love to learn things in fields that I have not tried out before. I think that it was fundamentally this that drove me to push into something outside of my comfort zone.</p>
+        <p>I learnt a lot during my two years taking the degree, but ultimately felt that it was not something I wanted to pursue full time as a career, which is how I got onto a Leave of Absence. I appreciate a multidisciplinary education as it gives me a wider range of perspectives to tap into when solving problems.</p>
+        <p>In my current job as a research associate in a technology SME, I can see this coming in particularly strongly when I incorporate human-centred design principles into the platforms I create.</p>
+      </div>
+    </div>
+
+    <div class="item" data-id="photo-4" data-fit="cover">
+      <div class="slot" data-graphic="assets/graphics/home/photo-4" data-label="Photo" data-size="500 × 600"></div>
+    </div>
+    <div class="item" data-id="photo-5" data-fit="cover">
+      <div class="slot" data-graphic="assets/graphics/home/photo-5" data-label="Photo" data-size="500 × 600"></div>
+    </div>
+    <div class="item" data-id="photo-6" data-fit="cover">
+      <div class="slot" data-graphic="assets/graphics/home/photo-6" data-label="Photo" data-size="500 × 600"></div>
+    </div>
+    <div class="item" data-id="photo-7" data-fit="cover">
+      <div class="slot" data-graphic="assets/graphics/home/photo-7" data-label="Photo" data-size="500 × 600"></div>
+    </div>
+
+    <!-- Music player (SoundCloud). To change the song: on SoundCloud, Share → Embed,
+         copy the new src="..." address and paste it over the one below. -->
+    <div class="item item--embed" data-id="music">
+      <iframe title="Music player" allow="autoplay; encrypted-media"
+        src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/soundcloud%253Atracks%253A216615321&color=%23d3c4a4&auto_play=true&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=true"></iframe>
+      <p class="embed-credit"><a href="https://soundcloud.com/tradishe_est" target="_blank" rel="noopener">Tradishe Est</a> · <a href="https://soundcloud.com/tradishe_est/creative-source-you-cant-hide-love-the-apple-scruffs-edit" target="_blank" rel="noopener">Creative Source - You Cant Hide Love (The Apple Scruffs Edit)</a></p>
+    </div>
+
+  </section>
+
+</main>
+</body>
+</html>

@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<!--
+  ======================================================================
+  TEMPLATE — copy this file to make a new project / post / experience.
+
+  1. Duplicate this file inside the posts/ folder and rename it,
+     e.g. posts/my-new-project.html  (lowercase, dashes, no spaces)
+  2. Change everything marked EDIT below. Delete the bits you don't need.
+  3. Add a matching block to assets/js/entries.js so it shows up as a card.
+
+  Pictures go in assets/images/. From this page you point to them with
+  ../assets/images/your-picture.jpg  (the ../ means "go up one folder").
+  ======================================================================
+-->
+<html lang="en" data-root="../">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EDIT: Title of the thing — Lizzie's Headspace</title>
+  <meta name="description" content="EDIT: one sentence describing this page.">
+  <link rel="icon" href="../assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <script src="../assets/js/entries.js" defer></script>
+  <script src="../assets/js/site.js" defer></script>
+</head>
+
+<!-- EDIT: data-page highlights the menu item. Use projects, industry,
+     experience or journal. -->
+<body data-page="projects">
+<main>
+
+  <section class="page-hero entry-hero">
+    <div class="wrap--read">
+      <!-- EDIT: point this back at the right section page -->
+      <a class="back-link" href="../projects.html">← All projects</a>
+      <span class="kicker">EDIT: Project · 2026</span>
+      <h1>EDIT: Title of the thing</h1>
+      <p class="lede">EDIT: A one or two sentence summary of what this is.</p>
+      <ul class="tags">
+        <li>EDIT tag</li>
+        <li>Another tag</li>
+      </ul>
+    </div>
+  </section>
+
+  <article class="wrap--read">
+
+    <!-- COVER IMAGE — EDIT the file name to match this page.
+         For posts/my-new-project.html use assets/images/my-new-project-cover
+         and drop my-new-project-cover.png (or .jpg / .svg) into assets/images/.
+         No extension needed here; it finds whichever one you saved.
+         Until the file exists, a grey placeholder box shows instead. -->
+    <div class="slot cover" data-graphic="assets/images/EDIT-cover" data-label="Cover image" data-size="1600 × 800"></div>
+
+    <!-- ANY OTHER GRAPHIC SLOT works the same way, anywhere on any page:
+         <div class="slot" data-graphic="assets/graphics/my-doodle" data-label="Doodle" data-size="400 × 400"></div> -->
+
+    <div class="prose">
+
+      <h2>EDIT: A heading</h2>
+      <p>Write normal paragraphs inside &lt;p&gt; … &lt;/p&gt;. Each new paragraph gets its own pair.</p>
+      <p>You can make text <strong>bold</strong>, <em>italic</em>, or a <a href="https://example.com">link</a>.</p>
+
+      <h2>A list</h2>
+      <ul>
+        <li>One thing</li>
+        <li>Another thing</li>
+      </ul>
+
+      <h2>A quote or highlight</h2>
+      <blockquote>
+        <p>Something you want to stand out.</p>
+      </blockquote>
+
+      <h2>A single picture with a caption</h2>
+      <figure>
+        <img src="../assets/images/your-picture.jpg" alt="describe the picture">
+        <figcaption>A caption under the picture.</figcaption>
+      </figure>
+
+      <h2>A grid of pictures</h2>
+      <!-- Add or remove <figure> blocks freely. Clicking a picture zooms it. -->
+      <div class="gallery">
+        <figure><img src="../assets/images/pic-1.jpg" alt=""><figcaption>Optional caption</figcaption></figure>
+        <figure><img src="../assets/images/pic-2.jpg" alt=""></figure>
+        <figure><img src="../assets/images/pic-3.jpg" alt=""></figure>
+      </div>
+
+      <h2>A video</h2>
+      <!-- YouTube: replace VIDEO_ID with the code after "watch?v=" -->
+      <div class="video">
+        <iframe src="https://www.youtube.com/embed/VIDEO_ID" title="Video" allowfullscreen></iframe>
+      </div>
+      <!-- Or your own video file in assets/images/:
+      <div class="video"><video src="../assets/images/clip.mp4" controls></video></div>
+      -->
+
+      <p class="aside">A small, quieter side note.</p>
+    </div>
+  </article>
+
+  <!-- "More like this" — shows other entries from the same section.
+       EDIT data-section to match: projects | industry | experience | journal -->
+  <section class="section more">
+    <div class="wrap">
+      <div class="section-head"><h2>More to explore</h2></div>
+      <div class="card-grid" data-section="projects" data-limit="3"></div>
+    </div>
+  </section>
+
+</main>
+</body>
+</html>
